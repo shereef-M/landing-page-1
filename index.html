@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Landing page</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: "roboto";
+        background-color: #001f3f;
+        color: #c8a67d;
+      }
+      ul {
+        display: flex;
+        justify-content: space-around;
+        list-style-type: none;
+      }
+
+      ul li a {
+        color: #c8a67d;
+        font-size: 22px;
+        text-decoration: none;
+      }
+      .first {
+        font-size: 22px;
+        margin-top: 130px;
+        text-align: center;
+      }
+      .hero {
+        margin-left: 20px;
+      }
+      .button {
+        height: 35px;
+        width: 130px;
+        border-radius: 10%;
+        cursor: pointer;
+        background-color: #c8a67d;
+      }
+      .button a {
+        font-size: 16px;
+        margin: 20px;
+        text-decoration: none;
+        color: #001f3f;
+      }
+      .button:hover {
+        color: white;
+        background-color: white;
+        transform: scale(1.2);
+      }
+      .the {
+        display: flex;
+        justify-content: center;
+      }
+      img {
+        width: 30%; /* each image takes 30% of the container */
+        height: auto; /* keeps aspect ratio */
+        margin: 1%; /* little spacing */
+      }
+      .size {
+        border: 2px solid black;
+        border-radius: 18%;
+      }
+      .init {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>LOGO</h1>
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">PRODUCT</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2 class="first"><em>Welcome to our page</em></h2>
+      <p>in here we offer :</p>
+      <p>
+        Trusted Deals on New & Used Cars,Find Your Next Ride at the Best Price,
+        Drive Away with Confidence, Your Journey Starts Here, Affordable Cars,
+        Reliable Service. So come to any of our branches and get yourself the
+        deal of a lifetime.
+      </p>
+      <div class="the">
+        <button class="button"><a href="#">Click here</a></button>
+      </div>
+    </section>
+
+    <section class="cars">
+      <div class="one">
+        <img class="size" src="images/audi.jpg" alt="audi" />
+
+        <img class="size" src="images/bmw.jpg" alt="bmw" />
+
+        <img class="size" src="images/mercedes.jpg" alt="mercedes" />
+      </div>
+    </section>
+    <footer class="init">
+      <p class="foot">&copy; sarkin mota.</p>
+      <p>find us at youatemuch@gmail.com</p>
+    </footer>
+  </body>
+</html>
